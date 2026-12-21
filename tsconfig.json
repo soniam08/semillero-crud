@@ -1,0 +1,5 @@
+{
+  "extends": "./src/.umi/tsconfig.json",
+  "compilerOptions": { "strict": true, "skipLibCheck": true, "allowImportingTsExtensions": true, "noEmit": true },
+  "include": ["src", ".umirc.ts"]
+}

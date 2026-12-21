@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="230" viewBox="0 0 370 230" fill="none">
+ <defs>
+  <pattern id="paper" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" fill="#6a5f4b" opacity=".17"/></pattern>
+ </defs>
+ <path d="M37 180c36-5 72-21 101-64m-62 54c-17-4-25-14-26-26 16 1 28 8 35 21m8-6c8-16 17-28 32-32-3 15-12 25-32 32m206-49c28-9 43-29 54-57m-25 43c15-2 26-9 32-22-12 0-23 4-32 13m-7 12c-1-18-6-28-18-36-3 16 3 28 18 36" stroke="#79906c" stroke-width="1.2" stroke-linecap="round"/>
+ <g transform="translate(82 39) rotate(-13 66 77)">
+  <rect x="3" y="6" width="136" height="163" rx="8" fill="#664b3b" opacity=".13"/>
+  <rect width="136" height="163" rx="7" fill="#eedbd5" stroke="#a77c74"/>
+  <rect x="9" y="10" width="118" height="143" rx="3" stroke="#b48b82"/>
+  <rect width="136" height="163" rx="7" fill="url(#paper)"/>
+  <path d="M21 27h94M21 138h94" stroke="#b48b82"/>
+  <text x="68" y="129" text-anchor="middle" fill="#76544f" font-size="12" font-family="Georgia,serif" letter-spacing="2">CALÉNDULA</text>
+  <path d="M69 114c0-16 0-27 4-43m-5 32c-2-10-10-13-19-15 2 9 10 14 19 15Zm1 5c3-8 9-11 19-13-3 8-11 12-19 13Z" stroke="#62795a" stroke-width="1.6"/>
+  <g transform="translate(73 64)" fill="#f3bf85" stroke="#a4644c" stroke-width="1">
+   <ellipse rx="4" ry="9" transform="rotate(0) translate(0 -10)"/><ellipse rx="4" ry="9" transform="rotate(60) translate(0 -10)"/><ellipse rx="4" ry="9" transform="rotate(120) translate(0 -10)"/><ellipse rx="4" ry="9" transform="rotate(180) translate(0 -10)"/><ellipse rx="4" ry="9" transform="rotate(240) translate(0 -10)"/><ellipse rx="4" ry="9" transform="rotate(300) translate(0 -10)"/><circle r="6" fill="#ba774e"/>
+  </g>
+ </g>
+ <g transform="translate(191 23) rotate(12 63 84)">
+  <rect x="4" y="7" width="131" height="166" rx="8" fill="#455743" opacity=".16"/>
+  <rect width="131" height="166" rx="7" fill="#e1e9d8" stroke="#829477"/>
+  <rect width="131" height="166" rx="7" fill="url(#paper)"/>
+  <rect x="9" y="9" width="113" height="148" rx="3" stroke="#94a48a"/>
+  <path d="M22 28h87M22 139h87" stroke="#94a48a"/>
+  <path d="M65 116c3-26 1-50-1-67m3 55c0-17 8-25 27-27-4 18-13 25-27 27Zm-1-13c-2-15-9-24-26-25 1 18 12 23 26 25Zm-1-16c2-13 8-20 23-22-1 14-10 22-23 22Zm0-9c-9-15-12-22-7-32 11 8 14 21 7 32Z" fill="#b7c8a9" stroke="#617c58" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="65" y="130" text-anchor="middle" fill="#4a6044" font-size="13" font-family="Georgia,serif" letter-spacing="2">ALBAHACA</text>
+ </g>
+ <g fill="#c6a579" stroke="#9e7a52" stroke-width=".6"><ellipse cx="153" cy="211" rx="3" ry="1.5" transform="rotate(23 153 211)"/><ellipse cx="169" cy="220" rx="4" ry="1.7" transform="rotate(-17 169 220)"/><ellipse cx="181" cy="210" rx="2.8" ry="1.4" transform="rotate(-40 181 210)"/><ellipse cx="194" cy="219" rx="3.3" ry="1.5" transform="rotate(18 194 219)"/></g>
+</svg>
