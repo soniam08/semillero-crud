@@ -60,9 +60,33 @@ footer{padding:16px 3px;color:#57584e;font-size:13px}
 .seed-actions-cell .row-actions{justify-content:center;flex-wrap:nowrap}
 .seed-icon-action.ant-btn{color:#000;width:36px;height:36px;padding:0}
 .seed-icon-action.ant-btn:hover,.seed-icon-action.ant-btn:focus-visible{color:#000;background:#edf0e7}
-.seed-icon-action svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;display:block}
+.seed-icon-action svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+/* Cabecera ligeramente sombreada y división discreta de la columna fija. */
+.seed-table{
+  --seed-header-bg:#eef0ec;
+  --seed-table-line:#d8dfd6;
+  --seed-header-separator:#cbd4ca;
+}
+.seed-table .ant-table-container{border:1px solid var(--seed-table-line);border-radius:8px}
+.seed-table .ant-table-thead > tr > th{
+  background:var(--seed-header-bg);
+  color:#2c3831;
+  font-weight:600;
+  border-bottom-color:var(--seed-table-line);
+}
+.seed-table .ant-table-container .ant-table-thead > tr > th.ant-table-cell:not(:last-child)::before{
+  background:var(--seed-header-separator);
+  height:52%;
+}
+.seed-table .ant-table-tbody > tr > td{border-bottom-color:var(--seed-table-line)}
+.seed-table .ant-table-tbody > tr:last-child > td{border-bottom:0}
+.seed-table th.seed-actions-cell.ant-table-cell-fix-right{background:var(--seed-header-bg)}
 .seed-table td.seed-actions-cell.ant-table-cell-fix-right{background:#fffdfa}
-.seed-table th.seed-actions-cell.ant-table-cell-fix-right{background:#faf9f5}
+.seed-table .seed-actions-cell.ant-table-cell-fix-right-first{
+  box-shadow:-7px 0 9px -9px rgba(37,54,46,.65),inset 1px 0 var(--seed-table-line);
+}
+.seed-table .seed-actions-cell.ant-table-cell-fix-right-first::after{box-shadow:none}
 @media (max-width:620px){
  .seed-cards .seed-icon-action.ant-btn{width:44px;height:44px}
 }
