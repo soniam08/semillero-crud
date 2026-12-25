@@ -24,3 +24,20 @@ Las rutas usan hash y los recursos de compilación son relativos para servir `di
 - `src/hooks/useSeedFilters.ts`: búsqueda y filtros combinados.
 - `src/components/`: formulario, inventario adaptable y control de sobres.
 - `src/pages/index.tsx`: integra las piezas en la pantalla principal.
+
+## Seguridad y mantenimiento
+
+- El inventario guardado se valida antes de mostrarlo: identificadores y nombres únicos, cantidades de 0 a 999 y límites de longitud. Si el almacenamiento no es válido, no se sobrescriben los datos.
+- Umi se conserva y se fija en la versión 4.7.50. Se han aplicado sustituciones compatibles de Babel Runtime, Terser y la rama 1.x de path-to-regexp; el resto de ramas de path-to-regexp mantienen sus versiones compatibles.
+- Comprobación del 25 de diciembre de 2026: `npm audit` pasó de 45 a 38 avisos (11 a 9 de gravedad alta; ninguno crítico). Los avisos restantes están asociados a dependencias transitivas de Umi. Se evitan actualizaciones mayores forzadas porque pueden romper el framework. Este resultado no es una certificación de seguridad.
+- La demo usa datos ficticios; no debe almacenar datos sensibles. Sirve únicamente la compilación estática `dist/` y no expongas el servidor de desarrollo a Internet.
+
+Para repetir las comprobaciones:
+
+```bash
+npm ci
+npm audit
+npm test
+npm run typecheck
+npm run build
+```

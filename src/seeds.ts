@@ -28,7 +28,19 @@ export function readSeeds(storage: Pick<Storage, 'getItem'>): Seed[] {
   const text = storage.getItem(storageKey);
   if (text === null) return samples;
   const rows: unknown = JSON.parse(text);
-  if (!Array.isArray(rows) || !rows.every(s => typeof s?.id === 'string' && typeof s.name === 'string' && families.includes(s.family) && Number.isInteger(s.packets) && s.packets >= 0 && (s.notes == null || typeof s.notes === 'string'))) throw Error('El inventario guardado no es válido.');
+  if (!Array.isArray(rows)) throw Error('El inventario guardado no es válido.');
+  const ids = new Set<string>();
+  const names = new Set<string>();
+  for (const row of rows) {
+    if (!row || typeof row !== 'object' || Array.isArray(row)) throw Error('El inventario guardado no es válido.');
+    const { id, name, family, packets, notes } = row;
+    if (typeof id !== 'string' || !id.trim() || ids.has(id)
+      || typeof name !== 'string' || !name.trim() || name.length > 70 || names.has(normal(name))
+      || !families.includes(family) || !Number.isInteger(packets) || packets < 0 || packets > 999
+      || (notes != null && (typeof notes !== 'string' || notes.length > 220))) throw Error('El inventario guardado no es válido.');
+    ids.add(id);
+    names.add(normal(name));
+  }
   return rows;
 }
 

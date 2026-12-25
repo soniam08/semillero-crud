@@ -30,3 +30,20 @@ test('ajusta sobres sin números negativos ni desbordar el máximo', () => {
   assert.equal(adjustPackets(max, max[0].id, 1), max);
   assert.equal(adjustPackets(samples, 'ausente', 1), samples);
 });
+
+
+test('rechaza registros manipulados y claves duplicadas sin alterar el guardado', () => {
+  const malformed = [
+    [{ ...samples[0], packets: 1000 }],
+    [{ ...samples[0], name: '   ' }],
+    [{ ...samples[0], id: '' }],
+    [{ ...samples[0], notes: 'a'.repeat(221) }],
+    [samples[0], { ...samples[1], id: samples[0].id }],
+    [samples[0], { ...samples[1], name: samples[0].name.toUpperCase() }],
+  ];
+  for (const rows of malformed) {
+    const stored = JSON.stringify(rows);
+    assert.throws(() => readSeeds({ getItem: () => stored }), /no es válido/);
+  }
+  assert.deepEqual(readSeeds({ getItem: () => JSON.stringify(samples) }), samples);
+});
